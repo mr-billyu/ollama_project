@@ -1,0 +1,26 @@
+{
+  "translation": "DRA",
+  "passages": [
+    {
+      "book": "Matthew",
+      "chapter": 26,
+      "start_verse": 36,
+      "end_verse": 46,
+      "event": "Jesus prays in Gethsemane"
+    },
+    {
+      "book": "Mark",
+      "chapter": 14,
+      "start_verse": 32,
+      "end_verse": 42,
+      "event": "Jesus prays in Gethsemane"
+    },
+    {
+      "book": "Luke",
+      "chapter": 22,
+      "start_verse": 39,
+      "end_verse": 46,
+      "event": "Jesus prays in Gethsemane"
+    }
+  ]
+}

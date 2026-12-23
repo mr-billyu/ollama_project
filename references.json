@@ -1,0 +1,104 @@
+{
+  "title": "The Covenant with Abraham",
+  "translation": "DRA",
+  "passages": [
+    {
+      "book": "Genesis",
+      "chapter": 12,
+      "start_verse": 1,
+      "end_verse": 3,
+      "event": "God calls Abraham and promises to bless all nations through him"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 12,
+      "start_verse": 6,
+      "end_verse": 7,
+      "event": "God promises the land to Abraham's descendants"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 13,
+      "start_verse": 14,
+      "end_verse": 17,
+      "event": "God renews the promises of land and numerous descendants"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 15,
+      "start_verse": 1,
+      "end_verse": 21,
+      "event": "God establishes His covenant with Abraham"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 17,
+      "start_verse": 1,
+      "end_verse": 14,
+      "event": "God confirms the everlasting covenant and establishes circumcision as its sign"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 17,
+      "start_verse": 15,
+      "end_verse": 21,
+      "event": "God promises that Sarah will bear Isaac, through whom the covenant will continue"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 21,
+      "start_verse": 1,
+      "end_verse": 12,
+      "event": "Isaac is born and God confirms that the covenant line will continue through him"
+    },
+    {
+      "book": "Genesis",
+      "chapter": 22,
+      "start_verse": 15,
+      "end_verse": 18,
+      "event": "God confirms His promise to Abraham with an oath after the offering of Isaac"
+    },
+    {
+      "book": "Luke",
+      "chapter": 1,
+      "start_verse": 54,
+      "end_verse": 55,
+      "event": "Mary recalls God's mercy and His promise to Abraham and his descendants"
+    },
+    {
+      "book": "Luke",
+      "chapter": 1,
+      "start_verse": 68,
+      "end_verse": 75,
+      "event": "Zechariah proclaims God's remembrance of His covenant and oath to Abraham"
+    },
+    {
+      "book": "Acts",
+      "chapter": 3,
+      "start_verse": 25,
+      "end_verse": 26,
+      "event": "Peter explains the promise to Abraham and its blessing through Jesus Christ"
+    },
+    {
+      "book": "Romans",
+      "chapter": 4,
+      "start_verse": 1,
+      "end_verse": 25,
+      "event": "Paul explains Abraham's faith and the promise of righteousness through faith"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 3,
+      "start_verse": 6,
+      "end_verse": 18,
+      "event": "Paul explains the promise to Abraham and its fulfillment in Christ"
+    },
+    {
+      "book": "Galatians",
+      "chapter": 3,
+      "start_verse": 26,
+      "end_verse": 29,
+      "event": "Those who belong to Christ become Abraham's descendants and heirs according to the promise"
+    }
+  ]
+}
